@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#f3efe8"/>
+    </linearGradient>
+    <linearGradient id="bodyYellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <!-- Distant hills -->
+  <path d="M0 340 Q220 260 460 315 T960 290 L960 400 L0 400 Z" fill="#cbd5c0"/>
+  <!-- Compacted gravel road -->
+  <rect y="380" width="960" height="160" fill="#7c756b"/>
+  <rect y="380" width="960" height="16" fill="#9a9287"/>
+  <!-- Vibratory Road Roller / Compactor -->
+  <g transform="translate(170, 145)">
+    <!-- Rear cab & engine hood -->
+    <rect x="330" y="55" width="180" height="110" rx="8" fill="url(#bodyYellow)" stroke="#1f2937" stroke-width="4"/>
+    <!-- Cab glass -->
+    <rect x="355" y="15" width="110" height="55" rx="6" fill="#334155" stroke="#1f2937" stroke-width="4"/>
+    <rect x="368" y="25" width="84" height="35" rx="3" fill="#93c5fd" opacity="0.65"/>
+    <!-- Connecting frame to front drum -->
+    <path d="M140 165 L340 120 L340 155 L180 190 Z" fill="url(#bodyYellow)" stroke="#1f2937" stroke-width="4"/>
+    <!-- Front steel vibratory drum -->
+    <circle cx="145" cy="195" r="76" fill="#64748b" stroke="#1f2937" stroke-width="5"/>
+    <circle cx="145" cy="195" r="46" fill="#94a3b8" stroke="#1f2937" stroke-width="4"/>
+    <circle cx="145" cy="195" r="14" fill="#1f2937"/>
+    <!-- Rear heavy tire -->
+    <circle cx="465" cy="195" r="76" fill="#1f2937"/>
+    <circle cx="465" cy="195" r="40" fill="#eab308" stroke="#0f172a" stroke-width="4"/>
+    <circle cx="465" cy="195" r="14" fill="#1f2937"/>
+  </g>
+</svg>

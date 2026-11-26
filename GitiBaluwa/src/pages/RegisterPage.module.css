@@ -1,0 +1,196 @@
+﻿.page {
+  min-height: calc(100vh - var(--navbar-h));
+  background: var(--color-forest);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8) var(--space-4);
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+}
+
+.card {
+  background: #FFFFFF;
+  border: 1px solid var(--color-surface-3);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logoRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  margin-bottom: var(--space-3);
+}
+
+.logoMark {
+  width: 32px;
+  height: 32px;
+  background: var(--teal-deep);
+  color: #FFFFFF;
+  border-radius: 6px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brandName {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--teal-deep);
+}
+
+.brandName span {
+  color: var(--accent);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--teal-deep);
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--color-mist);
+}
+
+/* Role Selector */
+.roleSelection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.roleGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+@media (max-width: 500px) {
+  .roleGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.roleCard {
+  background: #FFFFFF;
+  border: 2px solid var(--color-surface-3);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: all var(--dur-fast);
+}
+
+.roleCard:hover {
+  border-color: #94A3B8;
+  background: var(--color-surface-2);
+}
+
+.roleActive {
+  border-color: var(--accent) !important;
+  background: var(--cream-light) !important;
+}
+
+.roleIconWrap {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #F1F5F9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.roleActive .roleIconWrap {
+  background: #FFFFFF;
+}
+
+.roleCard strong {
+  display: block;
+  font-size: 14px;
+  color: var(--teal-deep);
+}
+
+.roleCard span {
+  font-size: 11px;
+  color: var(--color-mist);
+}
+
+.errorBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-alert-bg);
+  border: 1px solid #FECACA;
+  color: var(--color-alert);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+@media (max-width: 500px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.submitBtn {
+  width: 100%;
+  margin-top: var(--space-2);
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--color-mist);
+  border-top: 1px solid var(--color-surface-2);
+  padding-top: var(--space-4);
+}
+
+.loginLink {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+

@@ -1,0 +1,185 @@
+/* ============================================================
+   GitiBaluwa — Component Styles v2
+   Teal + Cream palette. Fraunces serif headlines.
+   ============================================================ */
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 11px 22px;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: var(--radius);
+  transition: all var(--dur-base) var(--ease-standard);
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  line-height: 1.3;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+
+/* Primary — Orange-Red CTA */
+.btn-primary {
+  background: var(--accent);
+  color: #FFFFFF !important;
+  border-color: var(--accent);
+  box-shadow: 0 2px 8px rgba(242, 64, 10, 0.25);
+}
+.btn-primary:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  box-shadow: 0 4px 18px rgba(242, 64, 10, 0.35);
+  transform: translateY(-1px);
+}
+
+/* Ghost — outlined on light bg */
+.btn-ghost {
+  background: transparent;
+  color: var(--text-dark);
+  border-color: var(--surface-border);
+}
+.btn-ghost:hover {
+  background: var(--cream-light);
+  border-color: var(--sage);
+  color: var(--teal-deep);
+}
+
+/* Dark — teal filled */
+.btn-dark {
+  background: var(--teal-deep);
+  color: #FFFFFF !important;
+  border-color: var(--teal-deep);
+}
+.btn-dark:hover {
+  background: var(--teal-mid);
+}
+
+/* On hero (white bordered) */
+.btn-hero-ghost {
+  background: rgba(255,255,255,0.12);
+  color: #FFFFFF !important;
+  border-color: rgba(255,255,255,0.4);
+  backdrop-filter: blur(4px);
+}
+.btn-hero-ghost:hover {
+  background: rgba(255,255,255,0.22);
+  border-color: rgba(255,255,255,0.7);
+}
+
+/* Sizes */
+.btn-sm {
+  padding: 7px 16px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+.btn-lg {
+  padding: 15px 32px;
+  font-size: 16px;
+  border-radius: 10px;
+}
+.btn-block {
+  width: 100%;
+  display: flex;
+}
+
+/* ── Badges ── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  letter-spacing: 0.02em;
+}
+.badge::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.badge-pending    { background: var(--color-amber-bg); color: var(--color-amber); border-color: #FDE68A; }
+.badge-pending::before { background: var(--color-amber); }
+
+.badge-confirmed  { background: var(--color-green-bg); color: var(--color-green); border-color: #BBF7D0; }
+.badge-confirmed::before { background: var(--color-green); }
+
+.badge-dispatched { background: var(--accent-glow); color: var(--accent-dark); border-color: #FED7AA; }
+.badge-dispatched::before { background: var(--accent); }
+
+.badge-completed  { background: #F1F5F9; color: #64748B; border-color: #E2E8F0; }
+.badge-completed::before { background: #64748B; }
+
+.badge-cancelled  { background: var(--color-red-bg); color: var(--color-red); border-color: #FECACA; }
+.badge-cancelled::before { background: var(--color-red); }
+
+.badge-rejected   { background: var(--color-red-bg); color: var(--color-red); border-color: #FECACA; }
+.badge-rejected::before { background: var(--color-red); }
+
+.badge-available  { background: var(--color-green-bg); color: var(--color-green); border-color: #BBF7D0; }
+.badge-available::before { background: var(--color-green); }
+
+/* ── Form Inputs ── */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.input-label {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.input, .textarea, .select-input {
+  background: #FFFFFF;
+  border: 1.5px solid #D1D5DB;
+  border-radius: var(--radius);
+  color: var(--text-dark);
+  padding: 10px 14px;
+  font-size: 14px;
+  font-family: var(--font-ui);
+  outline: none;
+  transition: all var(--dur-fast);
+  width: 100%;
+}
+.input:focus, .textarea:focus, .select-input:focus {
+  border-color: var(--teal-deep);
+  box-shadow: 0 0 0 3px rgba(4, 75, 74, 0.12);
+}
+.input::placeholder, .textarea::placeholder { color: #9CA3AF; }
+:root[data-theme="dark"] .input,
+:root[data-theme="dark"] .textarea,
+:root[data-theme="dark"] .select-input {
+  background: var(--warm-card);
+  border-color: var(--warm-border-strong);
+  color: var(--text-primary);
+}
+.textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* ── Card ── */
+.card {
+  background: var(--surface-card);
+  border: var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  transition: all var(--dur-base) var(--ease-standard);
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+}

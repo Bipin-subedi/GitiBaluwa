@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="yard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5ded3"/>
+      <stop offset="100%" stop-color="#c9bfb0"/>
+    </linearGradient>
+    <linearGradient id="plank" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c68b53"/>
+      <stop offset="50%" stop-color="#b47741"/>
+      <stop offset="100%" stop-color="#9e6330"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#yard)"/>
+  <rect y="460" width="800" height="140" fill="#8c8070"/>
+  <!-- Stacked timber planks & beams -->
+  <g stroke="#6b3e19" stroke-width="2">
+    <rect x="70" y="385" width="660" height="58" rx="3" fill="url(#plank)"/>
+    <rect x="70" y="320" width="660" height="58" rx="3" fill="#bc7f47"/>
+    <rect x="90" y="255" width="620" height="58" rx="3" fill="url(#plank)"/>
+    <rect x="90" y="190" width="620" height="58" rx="3" fill="#c78b54"/>
+    <rect x="130" y="125" width="540" height="58" rx="3" fill="url(#plank)"/>
+  </g>
+  <!-- End-grain cross-section accents -->
+  <g fill="#ddb07e" stroke="#6b3e19" stroke-width="1.5">
+    <rect x="70" y="385" width="44" height="58" rx="2"/>
+    <rect x="70" y="320" width="44" height="58" rx="2"/>
+    <rect x="90" y="255" width="44" height="58" rx="2"/>
+    <rect x="90" y="190" width="44" height="58" rx="2"/>
+    <rect x="130" y="125" width="44" height="58" rx="2"/>
+  </g>
+</svg>

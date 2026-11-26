@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c3036"/>
+      <stop offset="100%" stop-color="#1a1c20"/>
+    </linearGradient>
+    <linearGradient id="rod" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9aa1ab"/>
+      <stop offset="38%" stop-color="#6b727d"/>
+      <stop offset="75%" stop-color="#454b54"/>
+      <stop offset="100%" stop-color="#2b2f36"/>
+    </linearGradient>
+    <pattern id="ribs" width="22" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <rect width="6" height="24" fill="rgba(255,255,255,0.16)"/>
+      <rect x="6" width="4" height="24" fill="rgba(0,0,0,0.32)"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="430" width="800" height="170" fill="#23262b"/>
+  <!-- Stacked bundled TMT steel rebar rods -->
+  <g transform="translate(0, 60)">
+    <!-- Back layer -->
+    <g>
+      <rect x="-20" y="90" width="840" height="28" rx="14" fill="url(#rod)"/>
+      <rect x="-20" y="90" width="840" height="28" rx="14" fill="url(#ribs)"/>
+      <rect x="-20" y="124" width="840" height="28" rx="14" fill="url(#rod)"/>
+      <rect x="-20" y="124" width="840" height="28" rx="14" fill="url(#ribs)"/>
+      <rect x="-20" y="158" width="840" height="28" rx="14" fill="url(#rod)"/>
+      <rect x="-20" y="158" width="840" height="28" rx="14" fill="url(#ribs)"/>
+      <rect x="-20" y="192" width="840" height="28" rx="14" fill="url(#rod)"/>
+      <rect x="-20" y="192" width="840" height="28" rx="14" fill="url(#ribs)"/>
+    </g>
+    <!-- Foreground bundle -->
+    <g transform="translate(0, 145)">
+      <rect x="-20" y="80" width="840" height="34" rx="17" fill="url(#rod)"/>
+      <rect x="-20" y="80" width="840" height="34" rx="17" fill="url(#ribs)"/>
+      <rect x="-20" y="120" width="840" height="34" rx="17" fill="url(#rod)"/>
+      <rect x="-20" y="120" width="840" height="34" rx="17" fill="url(#ribs)"/>
+      <rect x="-20" y="160" width="840" height="34" rx="17" fill="url(#rod)"/>
+      <rect x="-20" y="160" width="840" height="34" rx="17" fill="url(#ribs)"/>
+      <rect x="-20" y="200" width="840" height="34" rx="17" fill="url(#rod)"/>
+      <rect x="-20" y="200" width="840" height="34" rx="17" fill="url(#ribs)"/>
+    </g>
+    <!-- Steel strapping bands -->
+    <rect x="210" y="82" width="14" height="302" rx="3" fill="#d97706"/>
+    <rect x="576" y="82" width="14" height="302" rx="3" fill="#d97706"/>
+  </g>
+</svg>

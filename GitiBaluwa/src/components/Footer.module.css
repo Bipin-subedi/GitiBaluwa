@@ -1,0 +1,151 @@
+.footer {
+  background: var(--warm-off);
+  border-top: 1px solid var(--warm-border);
+  margin-top: auto;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1.1fr 1.4fr;
+  gap: 64px;
+  padding-top: 56px;
+  padding-bottom: 52px;
+}
+
+@media (max-width: 900px) {
+  .main {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-top: 44px;
+    padding-bottom: 40px;
+  }
+}
+
+.brandCol {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.brandLogo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logoMark {
+  width: 34px;
+  height: 34px;
+  background: var(--clay);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 13px;
+  color: #fff;
+}
+
+.brandName {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.brandName span {
+  color: var(--clay);
+}
+
+.brandDesc {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--text-body);
+  max-width: 340px;
+  margin: 0;
+}
+
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.contactIcon {
+  color: var(--clay);
+  flex-shrink: 0;
+}
+
+.linksGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  align-content: start;
+}
+
+@media (max-width: 640px) {
+  .linksGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.colTitle {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 4px;
+}
+
+.col a {
+  font-size: 13.5px;
+  color: var(--text-body);
+  text-decoration: none;
+  line-height: 1.4;
+  transition: color var(--dur-fast);
+}
+
+.col a:hover {
+  color: var(--clay);
+}
+
+.bottomBar {
+  border-top: 1px solid var(--warm-border);
+  padding: 18px 0;
+}
+
+.bottomContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.bottomTag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}

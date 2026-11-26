@@ -1,0 +1,13 @@
+{
+  "name": "gitibaluwa-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix GitiBaluwa run dev",
+    "build": "npm --prefix GitiBaluwa run build",
+    "start": "npm --prefix GitiBaluwa run dev",
+    "server": "npm --prefix backend run dev",
+    "server:start": "npm --prefix backend start",
+    "seed": "node backend/src/database/seed.js"
+  }
+}
