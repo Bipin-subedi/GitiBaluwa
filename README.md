@@ -1,4 +1,4 @@
-# GitiBaluwa - Student Project Documentation & Viva Guide
+# GitiBaluwa 
 
 ## 1. Project Overview
 **GitiBaluwa** is a fullstack web marketplace designed to bridge the gap between building contractors/individuals and local stone quarries/suppliers in Pokhara Valley.
