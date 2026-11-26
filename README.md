@@ -28,7 +28,7 @@ It digitizes the traditional offline process of ordering construction materials 
 ## 4. The 3 Core Roles & Workflows
 
 ### Role 1: Customer (Contractor / Home Builder)
-- **Login**: `customer@gitibaluwa.com` / `password123`
+
 - **Actions**:
   1. Browse Sand, Giti, Cement on `/materials`.
   2. Add items to cart.
@@ -36,14 +36,14 @@ It digitizes the traditional offline process of ordering construction materials 
   4. Track order status on `/dashboard` and `/orders`.
 
 ### Role 2: Quarry Supplier (Vendor)
-- **Login**: `vendor@gitibaluwa.com` / `password123`
+
 - **Actions**:
   1. Access Merchant Portal at `/vendor/dashboard`.
   2. View incoming site requisitions.
   3. Update order status: Click `Confirm` $\rightarrow$ `Dispatch` $\rightarrow$ `Deliver`.
 
 ### Role 3: Platform Administrator (Admin)
-- **Login**: `admin@gitibaluwa.com` / `password123`
+
 - **Actions**:
   1. View platform summary statistics at `/admin/dashboard`.
   2. Approve or revoke quarry merchant registrations.
