@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 44" width="210" height="44" role="img" aria-label="GitiBaluwa">
+  <!-- Icon mark -->
+  <rect x="2" y="4" width="36" height="36" rx="9" fill="#18120E" />
+  <polygon points="6,35 13,26 20,31 28,24 35,35" fill="#C2410C" />
+  <polygon points="11,35 18,28 24,32 30,27 35,35" fill="#F4C20D" />
+  <text x="20" y="24" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="14" letter-spacing="-0.5" fill="#FFFFFF">GB</text>
+
+  <!-- Wordmark -->
+  <text x="48" y="24" font-family="Arial Black, 'DM Sans', sans-serif" font-weight="900" font-size="20" letter-spacing="0.4" fill="#18120E">
+    GITI<tspan fill="#C2410C">BALUWA</tspan>
+  </text>
+  <text x="49" y="37" font-family="'Hind', 'Noto Sans Devanagari', sans-serif" font-weight="600" font-size="10.5" letter-spacing="0.3" fill="#6E6259">
+    गिट्टी बालुवा · POKHARA
+  </text>
+</svg>

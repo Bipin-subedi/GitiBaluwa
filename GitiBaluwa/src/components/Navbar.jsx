@@ -4,7 +4,7 @@ import { Sun, Moon } from '@phosphor-icons/react'
 import { useAuth } from '../context/AuthContext'
 import { useCart } from '../context/CartContext'
 import styles from './Navbar.module.css'
-import logo from '../assets/logo.png'
+import logo from '../assets/logo.svg'
 export default function Navbar() {
   const { user, logout } = useAuth()
   const { count } = useCart()
